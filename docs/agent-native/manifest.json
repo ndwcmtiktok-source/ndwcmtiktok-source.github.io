@@ -1,0 +1,40 @@
+{
+  "schema": "ndwcm.agent-native/1",
+  "repository": "ndwcmtiktok-source/ndwcmtiktok-source.github.io",
+  "reviewed_base": "62a64744d0220adb00ae34d30869eafbc65f58fd",
+  "source_branch": "main",
+  "status": "public documentation contribution; not deployment authorization",
+  "navigation_roots": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "index.html",
+    "privacy",
+    "terms",
+    "style.css",
+    "docs/agent-native"
+  ],
+  "required_paths": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "index.html",
+    "privacy/index.html",
+    "terms/index.html",
+    "style.css",
+    "docs/agent-native/agent.py",
+    "docs/agent-native/README.md",
+    "docs/agent-native/manifest.json"
+  ],
+  "verification": [
+    {
+      "scope": "Static site: inspect affected HTML, local navigation links, stylesheet and accessibility; use existing approved local browser/HTML checker if available. No deploy.",
+      "approval": "policy text and public claims require owner review"
+    }
+  ],
+  "source_of_truth": [
+    "index.html",
+    "privacy/index.html",
+    "terms/index.html",
+    "style.css"
+  ],
+  "map_policy": "tracked paths only, heuristic exclusions, no source contents; not an access-control boundary"
+}
