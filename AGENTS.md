@@ -1,0 +1,2 @@
+# Agent instructions — public static website
+Read CLAUDE.md and docs/agent-native/README.md. All content in this repository is public. Never include credentials, private documents, internal plans or private links. Use narrowly scoped isolated branches and verify affected HTML, navigation, responsive layout and accessibility. Legal text and public claims require owner approval; no deployment, merge or paid services without authorization. Report exact test evidence.
